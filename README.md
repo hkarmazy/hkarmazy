@@ -12,7 +12,7 @@
 
 ---
 
-### 🧸 What I study
+### 🧸 My Research
 
 Children don't play at random. They return to a few favourite toys, move between them in patterned ways, and their own actions create the next thing they see. I study how this **self-generated structure of play** (Zipf-like frequencies, small-world transitions between objects, memory for what came before) supports learning.
 
@@ -67,12 +67,5 @@ A toolkit for generating and analysing streams of item choices: frequency rankin
 </table>
 
 ---
-
-### 💬 Let's connect
-
-I love talking with people who think about learning, in kids or in machines. If you'd like to collaborate, ask about the E-Z memory model, or just say hello:
-
-<!-- TODO(Hadar): fill in or remove the links below -->
-📧 **Email:** `your.email@university.edu` &nbsp;·&nbsp; 🌐 **Website:** [your-site](https://example.com) &nbsp;·&nbsp; 🎓 **Google Scholar:** [profile](https://scholar.google.com)
 
 <p align="center"><sub>Thanks for stopping by 🌱</sub></p>
