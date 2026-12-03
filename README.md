@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hadar.jpg" width="160" alt="Hadar smiling" />
+<img src="assets/hadar.png" width="110" alt="Hadar smiling" />
 
 # Hi, I'm Hadar 👋
 
