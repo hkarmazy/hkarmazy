@@ -55,8 +55,10 @@ Website for the full-day IEEE workshop *Embodied Learning Mechanisms in the Real
 </td>
 <td width="50%" valign="top">
 
-#### 🌊 [NaturalStream](https://github.com/hkarmazy/NaturalStream)
-A toolkit for generating and analysing streams of item choices: frequency ranking, power-law fits, and the transition networks (clustering, path length) behind play episodes.
+#### 🌊 [NaturalStream](https://ezstream.streamlit.app)
+An interactive app that generates streams of item choices from a memory model of play (E-Z) and analyses them: frequency ranking, power-law fits, and the transition networks (clustering, path length) behind play episodes.
+
+**[▶ Try the live demo](https://ezstream.streamlit.app)**
 
 </td>
 </tr>
