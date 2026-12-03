@@ -54,6 +54,8 @@ Code and trained models for the ICDL 2026 paper *Attractor Landscape Training: V
 #### 🐣 [Robots, Infants & Chicks](https://github.com/hkarmazy/robots-infants-chicks)
 Website for the full-day IEEE workshop *Embodied Learning Mechanisms in the Real World* (Czech Technical University, Prague), bringing together robotics, cognitive science, and developmental psychology.
 
+🌐 [Visit the workshop website](https://hkarmazy.github.io/robots-infants-chicks/)
+
 </td>
 <td width="50%" valign="top">
 
