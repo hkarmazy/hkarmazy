@@ -10,11 +10,9 @@
 
 ---
 
-### 🧸 My Research
+### My Research
 
-Children don't play at random. They return to a few favourite toys, move between them in patterned ways, and their own actions create the next thing they see. I study how this **self-generated structure of play** (Zipf-like frequencies, small-world transitions between objects, memory for what came before) supports learning.
-
-I bring the same question to machines: what happens when a neural network or a robot learns from data shaped like a child's play session? My work sits between **developmental psychology, cognitive science, and robotics**, with a soft spot for embodied learners of every kind: robots, infants, and chicks.
+Young humans, those little children you see around, are fast and robust learners. At every moment, their experiences and interactions with the real world are not random. They return to a few frequent objects in their environment repeatedly, move between them in predictable patterns, and their own actions create the next thing they see, reach for, and learn about. I study how this **self-generated structure of free play** (Zipf-like frequencies, small-world transitions between objects, memory for what came before) supports learning in humans and machines.
 
 <p align="center">
   <img src="assets/play-together.jpg" width="560" alt="An infant, a small humanoid robot, and baby chicks playing with stacking rings" />
