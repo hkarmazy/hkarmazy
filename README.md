@@ -15,7 +15,7 @@
 Young humans, those little children you see around, are fast and robust learners. At every moment, their experiences and interactions with the real world are not random. They return to a few frequent objects in their environment repeatedly, move between them in predictable patterns, and their own actions create the next thing they see, reach for, and learn about. I study how this **self-generated structure of daily experiences** (Zipf-like frequencies, small-world transitions between objects, memory for what came before) supports learning in humans and machines.
 
 <p align="center">
-  <img src="assets/play-together.jpg" width="560" alt="An infant, a small humanoid robot, and baby chicks playing with stacking rings" />
+  <img src="assets/play-together.jpg" width="448" alt="An infant, a small humanoid robot, and baby chicks playing with stacking rings" />
   <br/><sub><i>Robots, infants & chicks: embodied learners who generate their own training data.</i></sub>
 </p>
 
@@ -29,6 +29,8 @@ Young humans, those little children you see around, are fast and robust learners
 
 #### 🤖 [Learning to reach from child-like play](https://github.com/hkarmazy/robot-arm-child-play)
 A simulated MuJoCo arm plays the way children do: a memory model of toy choice (E-Z) decides what it reaches for. With an embedding memory of its own reaches it touches **63% of toys vs 29%** without, rising to **81%** by the 10th visit to a toy.
+
+🎮 [Reach-learning demo](https://hkarmazy.github.io/robot-arm-child-play/demo_html/reach_learning.html) · 🧩 [Architecture demo](https://hkarmazy.github.io/robot-arm-child-play/demo_html/architecture.html)
 
 </td>
 <td width="50%" align="center">
