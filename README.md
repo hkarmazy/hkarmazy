@@ -4,9 +4,7 @@
 
 # Hi, I'm Hadar 👋
 
-**Developmental scientist · Postdoctoral Fellow, Cognitive Development Lab, Indiana University Bloomington**
-
-*How do children turn messy, everyday play into knowledge, and can machines learn the same way?*
+*I believe every moment is a learning opportunity. Humans build rich knowledge from the everyday episodes of their lives—for naïve learners like children it may be toy play, mealtimes, and getting dressed; for adults it might be emailing, shopping, and driving—continuously learning without explicit instruction.*
 
 </div>
 
