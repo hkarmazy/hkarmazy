@@ -40,6 +40,16 @@ A simulated MuJoCo arm plays the way children do: a memory model of toy choice (
 <tr>
 <td colspan="2" valign="top">
 
+#### 🏔️ [Recognising rare objects from sparse names](https://github.com/hkarmazy/ML-sparse-data)
+Interactive demos of how play statistics shape a learner's embedding space: objects become valleys in a landscape, and Zipf + small-world play carves them differently from uniform training.
+
+🌐 [Training landscape demo](https://hkarmazy.github.io/embedding-landscape-demos/demos/training_landscape.html) · 🧊 [Embedding space in 3D](https://hkarmazy.github.io/embedding-landscape-demos/demos/embedding_explainer_3d.html) · 📂 [Code: ML-sparse-data](https://github.com/hkarmazy/ML-sparse-data)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 #### 🧠 [Learning from Episode Structure](https://github.com/hkarmazy/Learning-from-Episode-Structure)
 Code and trained models for the ICDL 2026 paper *Attractor Landscape Training: Visual Object Recognition with Play Statistics*. A 2×2 design asks how Zipfian frequency and small-world transitions, both hallmarks of children's play, shape what a visual recognition model learns.
 
