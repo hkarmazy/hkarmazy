@@ -76,6 +76,17 @@ An interactive app that generates streams of item choices from a memory model of
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🧶 Interactive workshop apps
+I believe in active learning. Instead of only describing complex ideas, I build my own apps so that participants can work through them together, with their own hands and their own data, and build an intuitive feel for concepts like frequency distributions, transition networks, and visual statistics.
+
+📿 [Bracelet Time-Series](https://hkarmazy.github.io/bracelet-time-series/): participants bead a bracelet, treat it as a time series, and see their color frequencies and transition network appear on a shared gallery. ([code](https://github.com/hkarmazy/bracelet-time-series))<br/>
+✏️ [Label Drawings](https://hkarmazy.github.io/label-drawings/): students draw and label everyday objects, and the class discovers together how man-made vs. natural and living vs. non-living objects differ in their visual properties. ([code](https://github.com/hkarmazy/label-drawings))
+
+</td>
+</tr>
 </table>
 
 ---
